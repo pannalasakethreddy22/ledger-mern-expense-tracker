@@ -1,6 +1,6 @@
 # Application screenshots
 
-Add genuine screenshots captured from the running Ledger application here before publishing the repository. Suggested files:
+
 
 - `dashboard.png`
 - `add-expense.png`
